@@ -1,0 +1,28 @@
+{
+  "name": "cr-digital-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interface do CR Digital: consome as seis rotas da nova API",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "amostra": "node scripts/gerar-amostra.mjs",
+    "build:amostra": "npm run amostra && tsc --noEmit && vite build --mode amostra --outDir dist-amostra"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

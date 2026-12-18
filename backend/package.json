@@ -1,0 +1,37 @@
+{
+  "name": "cr-digital-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend do CR Digital (rotinas industriais) que substitui a aplicação legada .NET 8",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "node dist/db/migrate.js",
+    "db:migrate:dev": "tsx src/db/migrate.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:integration": "vitest run -c vitest.integration.config.ts",
+    "test:all": "npm run test && npm run test:integration",
+    "bench": "node scripts/benchmark.mjs",
+    "comparar": "node scripts/comparar-com-legado.mjs"
+  },
+  "dependencies": {
+    "fastify": "^5.12.10",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.23.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "autocannon": "^9.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

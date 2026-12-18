@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-amostra/
+coverage/
+.DS_Store
+.env
+frontend/public/dados.json
+legado/bin/
+legado/obj/

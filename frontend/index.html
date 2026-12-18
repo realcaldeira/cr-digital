@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CR Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#" data-ir="painel"><span class="marca-sinal" aria-hidden="true"></span>CR Digital</a>
+  <nav class="menu" aria-label="Telas">
+    <a href="#" data-ir="painel" data-tela="painel">Painel</a>
+    <a href="#reunioes" data-ir="reunioes" data-tela="reunioes">Reuniões</a>
+    <a href="#dashboard-1" data-ir="dashboard-1" data-tela="dashboard">Dashboard</a>
+    <a href="#piaps" data-ir="piaps" data-tela="piaps">PIAPs</a>
+    <a href="#escalonamentos" data-ir="escalonamentos" data-tela="escalonamentos">Escalonamentos</a>
+    <a href="#entrega" data-ir="entrega" data-tela="entrega">Desempenho</a>
+  </nav>
+</header>
+<p class="aviso" id="aviso" hidden></p>
+<main id="app" class="conteudo"></main>
+<footer class="rodape">CR Digital · dados fictícios · as telas de dados mostram o tempo e as consultas SQL que a API gastou</footer>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

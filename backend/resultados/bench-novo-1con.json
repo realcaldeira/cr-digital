@@ -1,0 +1,62 @@
+{
+  "base": "http://localhost:3300",
+  "duracao_s": 8,
+  "conexoes": 1,
+  "quando": "2026-12-18T09:24:29.760Z",
+  "resultados": [
+    {
+      "rota": "GET /health",
+      "req_por_s": 10025,
+      "p50_ms": 0,
+      "p99_ms": 0,
+      "max_ms": 7,
+      "total": 80194,
+      "erros": 0
+    },
+    {
+      "rota": "GET /api/reunioes",
+      "req_por_s": 1229,
+      "p50_ms": 0,
+      "p99_ms": 1,
+      "max_ms": 8,
+      "total": 9829,
+      "erros": 0
+    },
+    {
+      "rota": "GET /api/dashboard/:plantaId",
+      "req_por_s": 903,
+      "p50_ms": 1,
+      "p99_ms": 2,
+      "max_ms": 13,
+      "total": 7227,
+      "erros": 0
+    },
+    {
+      "rota": "GET /api/piaps",
+      "req_por_s": 2149,
+      "p50_ms": 0,
+      "p99_ms": 0,
+      "max_ms": 4,
+      "total": 17184,
+      "erros": 0
+    },
+    {
+      "rota": "GET /api/escalonamentos",
+      "req_por_s": 3183,
+      "p50_ms": 0,
+      "p99_ms": 0,
+      "max_ms": 4,
+      "total": 25460,
+      "erros": 0
+    },
+    {
+      "rota": "GET /api/reunioes/:id/resumo",
+      "req_por_s": 1653,
+      "p50_ms": 0,
+      "p99_ms": 0,
+      "max_ms": 13,
+      "total": 13220,
+      "erros": 0
+    }
+  ]
+}
